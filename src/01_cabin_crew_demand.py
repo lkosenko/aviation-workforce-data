@@ -96,7 +96,7 @@ fig.text(0.06, 0.755, "New cabin crew needed by region, 2026–2045",
 
 fig.text(0.06, 0.07,
          "Source: Boeing Pilot & Technician Outlook 2026 (press release, 17 Jul 2026).\n"
-         "Per-day figure = 1,023,000 ÷ (20 × 365). Eurasia includes Europe and Russia/CIS.",
+         "Per-day figure = 1,023,000 ÷ (20 × 365). Regions as defined by Boeing; Eurasia includes Europe.",
          fontsize=13, color=TEXT_2, linespacing=1.5)
 fig.text(0.06, 0.035, "Yelizaveta  ·  ex-cabin crew → People Analytics (UCL)",
          fontsize=13, color=TEXT_2)

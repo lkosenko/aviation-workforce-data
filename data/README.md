@@ -14,7 +14,7 @@ Full report: https://www.boeing.com/pto
 **Notes**
 - Figures are rounded by Boeing to the nearest thousand. Regional rows sum exactly to the global row in both editions (this is checked in the script).
 - These are *forecasts of new personnel needed* (replacement + growth), not current headcount.
-- Boeing's "Eurasia" region covers Europe plus Russia and Central Asia.
+- Regions follow Boeing's definitions; "Eurasia" includes Europe.
 - Retrieved 9 Dec 2026.
 
 ## Planned sources for future posts
