@@ -9,7 +9,7 @@ I'm Yelizaveta, former Qatar Airways cabin crew (≈500 flights, ≈3,000 hours)
 | # | Question | Data | Chart | Post |
 |---|---|---|---|---|
 | 01 | How many new cabin crew will the world need, and where? | Boeing PTO 2025 & 2026 | [chart](charts/01_cabin_crew_by_region.png) | [draft](posts/01_cabin_crew_demand.md) |
-| 02 | Why do cabin crew leave? Attrition vs retirement | *planned* | | |
+| 02 | Why do cabin crew leave? The 2-year contract cliff in the Gulf | *planned* | | |
 | 03 | Rosters, rotations & fatigue: what the rules allow | *planned* | | |
 | 04 | What does one crew member leaving cost an airline? | *planned* | | |
 | 05 | What should airline HR do about it? | *planned* | | |

@@ -18,7 +18,7 @@ Three things stood out to me:
 
 2️⃣ Most of this isn't growth. Boeing estimates that about two-thirds of all new personnel will replace people who leave, and only one-third will support fleet growth. For pilots, most of that attrition is retirement. For cabin crew, it mostly isn't: people leave much earlier in their careers.
 
-3️⃣ The Middle East alone needs ~104,000 new crew. That's about 10% of global demand, from a region with a fraction of the world's population. As someone who was based in Doha, I've seen what that hiring machine looks like from the inside.
+3️⃣ The Middle East alone needs ~104,000 new crew. That's about 10% of global demand, from a region with a fraction of the world's population. Having been based in Doha, I'd add something you won't find in the forecast: in my experience, crew join on a fixed 2-year contract, and many leave as soon as it ends. That's turnover you can see coming years in advance, and it keeps the hiring machine running nonstop.
 
 So the real question for airlines isn't just "how many people do we hire?"
 
@@ -45,5 +45,6 @@ If you work in aviation HR or workforce planning, I'd love to hear what you see.
 | Pilot attrition mostly retirement; crew much less so | Boeing (Chris Broom) quoted in Aviation Week, Jul 2026: 85% of pilot attrition is retirement |
 | Middle East 104k ≈ 10% | 104,000 ÷ 1,023,000 = 10.2% |
 | Up 23,000 vs 2025 outlook (not used in post) | 1,023,000 − 1,000,000 |
+| 2-year contract, many leave when it ends | Personal observation, framed as "in my experience". Not a published statistic, so don't present it as one. To be tested in post 02 |
 
 **Check before posting:** the "almost 500 flights / ~3,000 hours" line is yours. Keep it only if you're comfortable naming Qatar Airways publicly.
