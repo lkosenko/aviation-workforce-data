@@ -34,7 +34,7 @@ I'll share what I find as I go.
 
 If you're cabin crew (current or former) or work in aviation HR, I'd really value your view: how long did you stay, and what made you leave or stay?
 
-📊 Data & code: [GitHub link]
+📊 Data & code: https://github.com/lkosenko/aviation-workforce-data
 
 #PeopleAnalytics #Aviation #CabinCrew #WorkforcePlanning #HRAnalytics
 
