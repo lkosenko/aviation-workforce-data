@@ -1,36 +1,42 @@
-# Post 01: The world needs ~140 new cabin crew every day
+# Post 01: A question I can't stop thinking about
 
 **Image:** `charts/01_cabin_crew_by_region.png`
 
 ---
 
-For three years I was one of them. Almost 500 flights, nearly 3,000 hours with Qatar Airways.
+A question I keep coming back to since I stopped flying:
 
-Now I'm studying People Analytics at UCL, so I looked at my old job as a workforce planning problem.
+If airlines need so many cabin crew, why is the job built in a way that makes so many of us leave?
 
-Boeing's latest Pilot & Technician Outlook says the industry needs 1,023,000 new cabin crew by 2045.
+For three years I flew with Qatar Airways. In my experience, crew join on a 2-year contract, and when it ends, many simply go home. I was always curious whether that's a problem airlines are trying to fix, or a model that actually works for them.
 
-That's roughly 140 new cabin crew every day for 20 years.
+Now that I'm studying People Analytics at UCL, I decided to look into it properly. Here's where I started.
 
-Three things stood out to me:
+Boeing's latest Pilot & Technician Outlook estimates the industry will need 1,023,000 new cabin crew by 2045. That's roughly 140 new crew every single day for 20 years.
 
-1️⃣ Cabin crew are the biggest group. They make up 42% of all new aviation personnel, ahead of both pilots (674k) and technicians (728k).
+A few things surprised me:
 
-2️⃣ Most of this isn't growth. Boeing estimates that about two-thirds of all new personnel will replace people who leave, and only one-third will support fleet growth. For pilots, most of that attrition is retirement. For cabin crew, it mostly isn't: people leave much earlier in their careers.
+→ Cabin crew are 42% of all new aviation personnel needed, more than pilots or technicians.
 
-3️⃣ The Middle East alone needs ~104,000 new crew. That's about 10% of global demand, from a region with a fraction of the world's population. Having been based in Doha, I'd add something you won't find in the forecast: in my experience, crew join on a fixed 2-year contract, and many leave as soon as it ends. That's turnover you can see coming years in advance, and it keeps the hiring machine running nonstop.
+→ About two-thirds of all that demand is to replace people who leave, not to grow fleets.
 
-So the real question for airlines isn't just "how many people do we hire?"
+→ For pilots, leaving mostly means retiring. For cabin crew, it mostly doesn't.
 
-It's "why do so many leave, and what does it cost us each time?"
+So much of the "1 million" isn't really about growth. It's about turnover.
 
-That's what I'll look at next: crew attrition, rosters and fatigue, and the cost of turnover. With data.
+What I don't know yet, and want to find out:
 
-If you work in aviation HR or workforce planning, I'd love to hear what you see. Is retention or recruitment the bigger headache right now?
+• How long do cabin crew actually stay, and is there a real "cliff" at the end of the first contract?
+• What does each person leaving cost an airline in recruitment and training?
+• Is high turnover a bug, or a deliberate business model?
+
+I'll share what I find as I go.
+
+If you're cabin crew (current or former) or work in aviation HR, I'd really value your view: how long did you stay, and what made you leave or stay?
 
 📊 Data & code: [GitHub link]
 
-#PeopleAnalytics #Aviation #CabinCrew #WorkforcePlanning #HRAnalytics #DataVisualization
+#PeopleAnalytics #Aviation #CabinCrew #WorkforcePlanning #HRAnalytics
 
 ---
 
@@ -38,13 +44,11 @@ If you work in aviation HR or workforce planning, I'd love to hear what you see.
 
 | Claim | Source / calculation |
 |---|---|
-| 1,023,000 new cabin crew, 674k pilots, 728k technicians, 2026–2045 | Boeing PTO 2026 press release, 17 Jul 2026 |
+| 1,023,000 new cabin crew, 2026–2045 | Boeing PTO 2026 press release, 17 Jul 2026 |
 | ~140 per day | 1,023,000 ÷ (20 × 365) = 140.1 |
 | 42% | 1,023,000 ÷ 2,425,000 = 42.2% |
 | Two-thirds replacement / one-third growth | Boeing PTO 2026 press release (all personnel, not cabin crew only) |
 | Pilot attrition mostly retirement; crew much less so | Boeing (Chris Broom) quoted in Aviation Week, Jul 2026: 85% of pilot attrition is retirement |
-| Middle East 104k ≈ 10% | 104,000 ÷ 1,023,000 = 10.2% |
-| Up 23,000 vs 2025 outlook (not used in post) | 1,023,000 − 1,000,000 |
-| 2-year contract, many leave when it ends | Personal observation, framed as "in my experience". Not a published statistic, so don't present it as one. To be tested in post 02 |
+| 2-year contract, many leave when it ends | Personal experience, framed as "in my experience". Not a published statistic. To be tested in post 02 |
 
-**Check before posting:** the "almost 500 flights / ~3,000 hours" line is yours. Keep it only if you're comfortable naming Qatar Airways publicly.
+**Check before posting:** keep the Qatar Airways mention only if you're comfortable naming the company publicly.

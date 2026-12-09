@@ -83,13 +83,13 @@ for s in ax.spines.values():
 ax.set_xlim(0, plot.new_cabin_crew.max() / 1000 * 1.15)
 
 # Titles: the headline is the insight, not the axis name
-fig.text(0.06, 0.935, "The world needs ~140 new cabin crew",
+fig.text(0.06, 0.935, "1 million new cabin crew by 2045.",
          fontsize=31, fontweight="bold", color=TEXT)
-fig.text(0.06, 0.895, "every single day for the next 20 years",
+fig.text(0.06, 0.895, "How long will they stay?",
          fontsize=31, fontweight="bold", color=TEXT)
 fig.text(0.06, 0.845,
-         f"1,023,000 new cabin crew by 2045: {crew_share:.0%} of all new aviation\n"
-         "personnel, more than pilots (674k) or technicians (728k).",
+         "That's ~140 new crew every day for 20 years, and about two-thirds\n"
+         "of all new aviation hiring is to replace people who leave.",
          fontsize=17, color=TEXT_2, va="top", linespacing=1.4)
 fig.text(0.06, 0.755, "New cabin crew needed by region, 2026–2045",
          fontsize=17, color=TEXT, fontweight="bold")
